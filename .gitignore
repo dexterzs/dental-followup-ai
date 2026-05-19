@@ -1,0 +1,26 @@
+# API Key
+api_key.txt
+deepseek.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.tmp.*
+
+# IDE
+.vscode/
+.idea/
+
+# Database
+data/*.db
+
+# Output
+output/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Streamlit
+.streamlit/secrets.toml
